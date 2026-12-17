@@ -2,7 +2,7 @@
   "format": "fusheng-keeper-template-1",
   "purpose": "空白主持记录。只写游戏事实，不填思维过程，不向玩家显示，普通单窗口可不用。空表不是既定真相。",
   "world_id": null,
-  "rules_revision": "1.0",
+  "rules_revision": "1.1",
   "ruler_revision": "R1",
   "current_page_id": null,
   "shared_facts": [],
