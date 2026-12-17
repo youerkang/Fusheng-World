@@ -1,0 +1,40 @@
+{
+  "format": "fusheng-illustrative-receipts-1",
+  "status": "试尺 R1 的独立算例，三个互不连通的样本，永不导入正史。",
+  "cases": [
+    {
+      "name": "整百年委托，首日结束",
+      "opening_stones": 1080,
+      "max_quote": 810,
+      "prepaid": 0,
+      "actual_days": 1,
+      "actual_charge": 10,
+      "refund": 0,
+      "redeemed": [],
+      "closing_stones": 1070
+    },
+    {
+      "name": "仅算兑换。记忆与投影直接相关，其余仅普通关联",
+      "base": {"memory":180,"projection":80,"experience":40},
+      "order": ["memory","experience","projection"],
+      "after_first": {"projection":120,"experience":50},
+      "after_second": {"projection":140},
+      "paid": [180,50,140],
+      "total":370,
+      "later_price_change_for_time_only":0
+    },
+    {
+      "name": "返还版的首笔；原赠与在奖励外单列",
+      "player_before":30,
+      "gift_to_student":1,
+      "source_before":25000,
+      "taken":12500,
+      "source_after":12500,
+      "delivered":10000,
+      "loss_to_environment":2500,
+      "mineral_carriers_before":20000,
+      "mineral_carriers_after":10000,
+      "player_after":10029
+    }
+  ]
+}

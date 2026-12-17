@@ -1,0 +1,31 @@
+{
+  "format": "fusheng-keeper-template-1",
+  "purpose": "空白主持记录。只写游戏事实，不填思维过程，不向玩家显示，普通单窗口可不用。空表不是既定真相。",
+  "world_id": null,
+  "rules_revision": "1.0",
+  "ruler_revision": "R1",
+  "current_page_id": null,
+  "shared_facts": [],
+  "branch_facts": [],
+  "causal_events": [],
+  "natural_clocks": [],
+  "actors_and_bodies": [],
+  "knowledge_by_actor": [],
+  "beliefs_by_actor": [],
+  "open_promises": [],
+  "personality_changes": [],
+  "resource_transfers": [],
+  "simulation_batches": [],
+  "inherited_memory_anchors": [],
+  "redemption_ledger": [],
+  "already_rendered_pages": [],
+  "index_notes": {
+    "fact": ["id", "subject", "relation", "value", "valid_from", "valid_to", "discovered_at", "scope", "parents", "witnesses", "evidence", "confidence"],
+    "event": ["id", "branch", "world_time", "actors", "prior_conditions", "changed_facts", "observed_by", "effect_ids"],
+    "actor": ["id", "body_id", "projection_id", "goals", "traits", "mood", "knowledge_ids", "belief_ids", "prior_commitments", "why_changed"],
+    "transfer": ["receipt", "source", "destination", "resource", "taken", "delivered", "loss_sink", "valid_time", "cause"],
+    "simulation": ["batch", "anchor", "intent", "horizon", "starting_realm", "actual_duration", "death_or_time", "paid", "public_report", "private_anchors", "eligibility", "quote", "redeemed", "individual_causal_links"],
+    "memory": ["batch", "inherited", "cue", "witness_ability", "player_pursued", "fixed_detail", "later_effects"],
+    "page": ["world", "id", "parent", "action", "motive", "visible_text", "art_id", "resource_snapshot", "receipt_ids", "suggestions", "visited_edges"]
+  }
+}
