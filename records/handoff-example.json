@@ -1,0 +1,20 @@
+{
+  "format": "fusheng-public-bookmark-1",
+  "edition": "1.2",
+  "ruler": "R2",
+  "scope": "独立验收样本，仅有当前公开页，无私册，不是正式世界",
+  "world": "验收卷",
+  "branch": "甲",
+  "cursor": "p05",
+  "committed_actions": 5,
+  "actor": {"name": "叶舟", "age": 24, "identity": "凡人，学徒", "ability": "无系统", "balance": {"文": 18}, "receivables": []},
+  "last_receipt": {"id": "r05", "before": 20, "paid": 2, "received": 0, "after": 18, "unit": "文", "reason": "茶钱"},
+  "pages": [{
+    "id": "p05", "parent": "p04", "when": "春分，午后", "where": "茶棚", "title": "待雨停", "image": null,
+    "paragraphs": ["你把两枚铜钱搁在碗边。老板挪了挪竹凳，给屋檐下躲雨的人让出一小块干地。"],
+    "suggestions": ["等雨停。", "问问还有多远。", "撑伞上路。"], "free_action": true,
+    "links_already_played": []
+  }],
+  "missing": ["p04 及此前原页", "私册"],
+  "next_action": null
+}
