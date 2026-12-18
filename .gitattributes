@@ -1,0 +1,10 @@
+# Keep the release checksums reproducible on all platforms.
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+LICENSE text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+*.pdf binary
+*.webp binary

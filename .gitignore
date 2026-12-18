@@ -1,0 +1,25 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+/.codex/
+/.local/
+/credentials.json
+/secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local test runs and actual player data
+/work/
+/outputs/
+/local-saves/
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+/build/
+/dist/
