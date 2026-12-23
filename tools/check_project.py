@@ -59,12 +59,27 @@ def check_content(files):
     sections.update(
         (path, data.decode("utf-8"))
         for path, data in files.items()
-        if path.startswith(("world/", "play/", "design/")) and path.endswith(".md")
+        if path == "design/01-rebuild.md" or (path.startswith(("world/", "play/")) and path.endswith(".md"))
     )
     for path, text in sections.items():
         section_count += 1
         if text.strip() not in book:
             errors.append(f"FUSHENG.md: section differs from {path}")
+
+    checks_title = files["design/02-checks.md"].decode("utf-8").splitlines()[0]
+    if checks_title in book:
+        errors.append("FUSHENG.md: keep acceptance scenarios in design/02-checks.md")
+    for path in ("FUSHENG.md", "PROMPT.md"):
+        content = files[path].decode("utf-8")
+        if re.search(r"^\s*(?:〔例〕|!\[.*?\]\(art/)", content, re.MULTILINE):
+            errors.append(f"{path}: keep worked examples and reference images outside play instructions")
+
+    prompts = re.findall(r"```text(.*?)```", files["PROMPT.md"].decode("utf-8"), re.DOTALL)
+    marker = "一、规则的优先级"
+    if len(prompts) != 2 or any(marker not in p for p in prompts) or (
+        prompts[0].partition(marker)[2] != prompts[1].partition(marker)[2]
+    ):
+        errors.append("PROMPT.md: upload and link versions must agree after the loading instructions")
 
     if "demos/DEMOS.md" in files:
         demos = files["demos/DEMOS.md"].decode("utf-8")
